@@ -2,6 +2,7 @@
 layout: post
 title: "Impressively Disappointing"
 date: 2026-11-30
+tags: [ai-assisted-coding]
 ---
 
 ## Sometimes it's impressive how disappointing AI can be.
